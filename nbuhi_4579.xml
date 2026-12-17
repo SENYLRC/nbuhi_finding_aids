@@ -1,0 +1,36 @@
+<?xml version="1.0"?><ead xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd" xmlns:ns2="http://www.w3.org/1999/xlink" xmlns="urn:isbn:1-931666-22-9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><eadheader audience="internal" countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid countrycode="us" mainagencycode="nbuhi">nbuhi_4579</eadid><filedesc><titlestmt><titleproper>Charles M. Olmsted family papers</titleproper><author>Peter Nelson</author></titlestmt><publicationstmt><date>2020-06-19</date><publisher>Buffalo History Museum. Research Library</publisher><address><addressline>The Buffalo History Museum</addressline><addressline>1 Museum Court</addressline><addressline>URI: http://www.buffalohistory.org</addressline><addressline>New York</addressline><addressline>http://www.buffalohistory.org</addressline><addressline>United States</addressline></address></publicationstmt></filedesc><profiledesc><creation>Finding aid created with EADitor by Amy Miller.</creation></profiledesc></eadheader><archdesc level="Collection"><did><unittitle label="Title">Charles M. Olmsted family papers</unittitle><unitid></unitid><origination><persname source="local">Charles M. (Morgan) Olmsted, 1881-1948.</persname></origination><langmaterial><language langcode="eng"> 
+            English
+            </language></langmaterial><unitdate type="inclusive" normal="1839/1940">
+            1839 - 1940
+        </unitdate><unitdate type="bulk" normal="1904/1940">
+            1904 - 1940
+        </unitdate><repository><corpname>The Buffalo History Museum</corpname><address><addressline>1 Museum Court</addressline><addressline>Buffalo, NY 14216</addressline><addressline>URI: http://www.buffalohistory.org</addressline><addressline>New York</addressline><addressline>http://www.buffalohistory.org</addressline><addressline>United States</addressline></address></repository></did><accessrestrict><p>Researchers wishing to access this collection must apply for a Scholar Pass and present valid photo ID upon arrival to the library.</p></accessrestrict><userestrict><p>Written permission required to reproduce and/or publish. Information on use and fees may be obtained from the Director of Library and Archives.</p></userestrict><bioghist><p>Charles Morgan Olmsted was born in Le Roy, N.Y., on January 19, 1881, the son of
+John B. Olmsted (a former Public Service Commissioner) and Clara Morgan Olmsted. He attended Old Central High
+School in Buffalo and later Phillips Exeter Academy in Exeter, N.H. in preparation for his enrollment at Harvard.
+From Harvard he received the Bachelor’s degree in 1903 and the M.A. in 1904. He attended the University of
+Göttingen for a while before earning his Ph.D. degree in astrophysics from the University of Bonn in 1906.
+From 1906 to 1909 Olmsted was a research assistant at the Mt. Wilson Observatory in California, where he did
+research in astrophysics and spectroscopics, prepared several scientific papers for publication, and earned notoriety
+within the scientific community for his discovery of the compound Calcium Hydride in the sun.
+Olmsted returned to Buffalo in 1910 and founded C.M.O. Physical Laboratory, Inc., located at Fourth and
+Carolina Sts. There he was engaged in aerodynamic research, designing airplane propellers and other airplane parts.
+Samples of his propeller and other aerodynamic developments have been on display at the Smithsonian Institution.
+During World War I, Dr. Olmsted served as a consultant to the Naval Advisory Board. Olmsted’s propellers were
+built for the first Navy airplanes to fly the Atlantic. In 1910 he designed a monoplane with two original features:
+retractable landing gear and laminated wood construction for the wings. This monoplane was exhibited at the Le Roy
+Historical Society.
+From 1932 to 1935 Olmsted was a research associate at the University of Buffalo, where he also served as
+President of the Physical Science Club. In 1937 Charles M. Olmsted was appointed district supervisor of the W.P.A.
+Federal Writers’ Project.
+Olmsted also owned office buildings and other properties in downtown Buffalo, including the Franklin-Huron
+Building and other buildings along Huron Street.
+With his wife, Elizabeth Hamlin Macniel Olmsted, Charles Olmsted had the following children:
+Dugald Macniel (b. ca. 1904); John Bartow, 2nd (b. 1905); Elizabeth A. (b. 1910; later Mrs. Preston Smith Jr.);
+Charlice (Chassie) (b. ca. 1912; later Mrs. Gilbert Sayward); Huntington (b. ca. 1916). The three Sons attended
+Harvard University; the two daughters attended Smith College.</p></bioghist><scopecontent><p>Personal and business correspondence of Charles M. Olmsted, 1909- 1940, including
+letters from his children and correspondence of C.M.O. Physical Laboratory, Inc. and the W.P.A. Federal Writers'
+Project; diary, [1934?]; sketches and blueprints for aerodynamic and solar research, ca. 1921-1935; papers from the
+record book of the University of Buffalo Physical Science Club, 1923-1929; and bills, receipts, checkbooks, tax
+records, insurance policies, leases of property owned by Charles Olmsted, and city court papers. Also,
+correspondence of Mrs. Charles M. Olmsted (Elizabeth Hamlin Macniel), mostly from her children; and ca. 13 letters
+of the Hamlin and Macniel families, 1839-1881, including letters to D.R. Hamlin.</p></scopecontent><controlaccess xmlns:xlink="http://www.w3.org/1999/xlink"><persname source="local">Hamlin, Daniel R. (Daniel Rainey), 1800-1881.</persname><persname source="local">Olmsted, Charles M., Mrs. (Elizabeth Hamlin Macniel), 1881-1958.</persname><corpname source="lcnaf" authfilenumber="n91065710" xlink:type="locator" xlink:href="http://id.loc.gov/authorities/names/n91065710">United States. Works Progress Administration.</corpname><corpname source="local">Federal Writers&#039; Project (N.Y.)</corpname><famname source="local">Hamlin Family</famname><famname source="local">Macniel family</famname></controlaccess><dsc><c id="c-1-1" level="series"><did><unittitle>Series I. Personal correspondence and diary, 1909-1940 and n.d.</unittitle></did></c><c id="c-2-1" level="series"><did><unittitle>Series II. Business correspondence, 1917-1939 and n.d.</unittitle></did></c><c id="c-3-1" level="series"><did><unittitle>Series III. Outgoing correspondence, 1920-1939 and n.d.</unittitle></did></c><c id="c-4-1" level="series"><did><unittitle>Series IV. Papers of Mrs. Charles M. Olmsted and family, 1904-1934</unittitle></did></c><c id="c-5-1" level="series"><did><unittitle>Series V. Hamlin-Macniel family correspondence, 1839-1889 and n.d.</unittitle></did></c><c id="c-6-1" level="series"><did><unittitle>Series VI. Science research notes, papers, sketches and blueprints, ca. 1910-1935</unittitle></did></c><c id="c-7-1" level="series"><did><unittitle>Series VII. Financial records, 1916-1940</unittitle></did></c><c id="c-8-1" level="series"><did><unittitle>Series VIII. Insurance and legal records, 1903-1935</unittitle></did></c><c id="c-9-1" level="series"><did><unittitle>Series IX. Membership and business cards, 1920-ca. 1934</unittitle></did></c></dsc></archdesc></ead>
